@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "C#Assiginment2oop/1.0.0": {
+        "dependencies": {
+          "C#Assignmentoop.2": "1.0.0"
+        },
+        "runtime": {
+          "C#Assiginment2oop.dll": {}
+        }
+      },
+      "C#Assignmentoop.2/1.0.0": {
+        "runtime": {
+          "C#Assignmentoop.2.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "C#Assiginment2oop/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "C#Assignmentoop.2/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
